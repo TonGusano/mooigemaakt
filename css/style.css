@@ -7,15 +7,15 @@
 
 /* 1. Variabelen ----------------------------------------------------------- */
 :root {
-  --petrol: #14484f;
-  --petrol-dark: #0d3237;
-  --petrol-soft: #dfeae8;
-  --cream: #fbf7ef;
-  --sand: #f2e9da;
-  --sand-dark: #e2d5bf;
-  --coral: #bf4a28;
-  --coral-dark: #9f3c1f;
-  --coral-soft: #f8e3d9;
+  --petrol: #2c6491;
+  --petrol-dark: #1b4366;
+  --petrol-soft: #e0ebf4;
+  --cream: #f5f9fc;
+  --sand: #e7f0f7;
+  --sand-dark: #c9dbea;
+  --coral: #1f8a76;
+  --coral-dark: #17705f;
+  --coral-soft: #dff2ec;
   --moss: #5f7345;
   --moss-soft: #e6ecd9;
   --ink: #24292b;
@@ -27,7 +27,7 @@
 
   --radius: 14px;
   --radius-sm: 8px;
-  --shadow: 0 1px 2px rgba(20, 40, 45, 0.06), 0 8px 24px rgba(20, 40, 45, 0.07);
+  --shadow: 0 1px 2px rgba(20, 45, 70, 0.06), 0 8px 24px rgba(20, 45, 70, 0.07);
   --max: 1140px;
   --gutter: clamp(1.1rem, 4vw, 2rem);
 }
@@ -90,7 +90,7 @@ img, svg { max-width: 100%; height: auto; }
 .section { padding-block: clamp(3.2rem, 8vw, 5.5rem); }
 .section--sand { background: var(--sand); }
 .section--white { background: var(--white); }
-.section--petrol { background: var(--petrol); color: #eef4f3; }
+.section--petrol { background: var(--petrol); color: #eef4fa; }
 .section--petrol h2, .section--petrol h3 { color: var(--white); }
 
 .section-head { margin-bottom: 2.4rem; }
@@ -118,7 +118,7 @@ img, svg { max-width: 100%; height: auto; }
 }
 .section--petrol .eyebrow { color: #cfe0b4; }
 .lead { font-size: 1.2rem; color: var(--ink-soft); }
-.section--petrol .lead { color: #dbe8e6; }
+.section--petrol .lead { color: #dbe7f2; }
 
 .grid { display: grid; gap: 1.4rem; }
 .grid--3 { grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
@@ -152,7 +152,7 @@ img, svg { max-width: 100%; height: auto; }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(251, 247, 239, 0.96);
+  background: rgba(245, 249, 252, 0.96);
   backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--sand-dark);
 }
@@ -404,7 +404,7 @@ img, svg { max-width: 100%; height: auto; }
 .section--petrol .check-list li::before { border-color: #cfe0b4; }
 
 .why-item { padding-top: 1.2rem; border-top: 3px solid rgba(255, 255, 255, 0.28); }
-.why-item p { color: #dbe8e6; margin: 0; }
+.why-item p { color: #dbe7f2; margin: 0; }
 
 /* Tijdelijke afbeeldingsvlakken */
 .placeholder {
@@ -415,9 +415,9 @@ img, svg { max-width: 100%; height: auto; }
   padding: 2rem;
   border-radius: var(--radius);
   background:
-    radial-gradient(circle at 80% 15%, rgba(191, 74, 40, 0.16), transparent 45%),
+    radial-gradient(circle at 80% 15%, rgba(31, 138, 118, 0.16), transparent 45%),
     linear-gradient(140deg, var(--petrol-soft), var(--sand));
-  border: 2px dashed rgba(20, 72, 79, 0.35);
+  border: 2px dashed rgba(44, 100, 145, 0.35);
   color: var(--petrol-dark);
   text-align: center;
 }
@@ -444,7 +444,7 @@ img, svg { max-width: 100%; height: auto; }
 .bladerboek-boek:not(.is-klaar) { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 0.8rem; }
 .bladerboek-boek:not(.is-klaar) .bladerboek-pagina:nth-child(n+5) { display: none; }
 .bladerboek-boek:not(.is-klaar) img { height: auto; aspect-ratio: 900 / 1274; background: var(--sand); }
-.bladerboek .stf__parent { filter: drop-shadow(0 10px 24px rgba(20, 72, 79, 0.18)); }
+.bladerboek .stf__parent { filter: drop-shadow(0 10px 24px rgba(44, 100, 145, 0.18)); }
 .bladerboek-knoppen { display: flex; justify-content: center; align-items: center; gap: 1rem; margin-top: 1.4rem; }
 .bladerboek-knoppen[hidden] { display: none; }
 .bladerboek-teller { min-width: 9.5em; text-align: center; color: var(--ink-soft); }
@@ -464,7 +464,7 @@ img, svg { max-width: 100%; height: auto; }
   display: flex; flex-direction: column; justify-content: center;
   padding: 3.2rem 1rem 1rem; background: #1d3437; overflow: hidden;
 }
-.bladerboek.is-schermvullend .bladerboek-teller { color: #e8eeee; }
+.bladerboek.is-schermvullend .bladerboek-teller { color: #e8eef4; }
 .bladerboek.is-schermvullend .bladerboek-download { display: none; }
 .bladerboek.is-schermvullend .bladerboek-groot { position: absolute; top: 0.6rem; right: 0.8rem; margin: 0; }
 html.bladerboek-open { overflow: hidden; }
@@ -512,7 +512,7 @@ html.bladerboek-open { overflow: hidden; }
   padding: clamp(2rem, 5vw, 3.4rem);
   border-radius: calc(var(--radius) + 6px);
   background: var(--petrol);
-  color: #eef4f3;
+  color: #eef4fa;
   text-align: center;
 }
 .cta-block h2 { color: var(--white); margin-inline: auto; }
@@ -701,8 +701,8 @@ html.bladerboek-open { overflow: hidden; }
 .contact-list strong { display: block; }
 
 /* 11. Footer -------------------------------------------------------------- */
-.site-footer { background: var(--petrol-dark); color: #d5e2e0; padding-block: 3.2rem 1.6rem; font-size: 1rem; }
-.site-footer a { color: #f1f6f5; }
+.site-footer { background: var(--petrol-dark); color: #d3e2ef; padding-block: 3.2rem 1.6rem; font-size: 1rem; }
+.site-footer a { color: #f1f6fb; }
 .site-footer a:hover { color: #ffd2c2; }
 .site-footer h2 { font-family: var(--font-body); font-size: 0.9rem; letter-spacing: 0.08em; text-transform: uppercase; color: #cfe0b4; margin-bottom: 0.9rem; }
 .footer-grid { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
@@ -755,10 +755,10 @@ html.bladerboek-open { overflow: hidden; }
 .site-header { background: var(--petrol-dark); border-bottom-color: var(--petrol-dark); }
 .header-inner { min-height: 6rem; }
 .logo-img { height: clamp(7rem, 13vw, 10rem); margin: 0.6rem 0; }
-.main-nav ul a { color: #f1f6f5; }
+.main-nav ul a { color: #f1f6fb; }
 .main-nav ul a:hover { background: rgba(255, 255, 255, 0.12); color: var(--white); }
 .main-nav ul a[aria-current="page"] { color: var(--white); }
-.nav-toggle { border-color: #f1f6f5; color: #f1f6f5; }
+.nav-toggle { border-color: #f1f6fb; color: #f1f6fb; }
 @media (max-width: 960px) {
   .main-nav ul a { border-bottom-color: rgba(255, 255, 255, 0.18); }
 }
@@ -799,7 +799,7 @@ html.bladerboek-open { overflow: hidden; }
 .split > div > h2:first-child { margin-top: 0; }
 
 /* Extra knop in de header: Handige hulp voor de achterblijvers */
-.header-hulp { border: 2px solid rgba(241, 246, 245, 0.75); color: #f1f6f5; background: transparent; }
+.header-hulp { border: 2px solid rgba(241, 246, 251, 0.75); color: #f1f6fb; background: transparent; }
 .header-hulp:hover { background: rgba(255, 255, 255, 0.12); color: var(--white); border-color: var(--white); }
 .header-hulp[aria-current="page"] { background: rgba(255, 255, 255, 0.14); border-color: var(--white); }
 .main-nav { gap: 0.9rem; }
@@ -880,3 +880,11 @@ html.bladerboek-open { overflow: hidden; }
 @media (max-width: 960px) {
   .header-extra-ehbo { font-size: 1.1rem; margin-left: -0.4rem; }
 }
+
+/* Blauwe stijl (dec 2026): zachte blauwe verloop zoals in de uitlegvideo */
+.site-header, .section--petrol {
+  background: radial-gradient(ellipse 120% 160% at 30% 0%, #4a8bbb 0%, #3a78a8 45%, #2c6491 100%);
+}
+.site-header { border-bottom-color: #2c6491; }
+.site-footer { background: #234f74; }
+
