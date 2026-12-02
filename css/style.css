@@ -890,5 +890,7 @@ html.bladerboek-open { overflow: hidden; }
 
 
 /* Draaiend logo op de homepage: klein en gecentreerd naast de welkomsttekst */
-.mg-globe { width: 100%; max-width: 240px; justify-self: center; align-self: center; margin-inline: auto; }
+.mg-globe { width: 100%; max-width: 240px; }
 .mg-globe canvas, .mg-globe img { display: block; width: 100%; height: auto; }
+.intro-tekst { max-width: 46rem; margin-inline: auto; }
+.intro-tekst .mg-globe { margin: 2rem auto; }
