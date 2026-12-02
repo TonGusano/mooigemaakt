@@ -888,3 +888,7 @@ html.bladerboek-open { overflow: hidden; }
 .site-header { border-bottom-color: #2c6491; }
 .site-footer { background: #234f74; }
 
+
+/* Draaiend logo op de homepage: klein en gecentreerd naast de welkomsttekst */
+.mg-globe { width: 100%; max-width: 240px; justify-self: center; align-self: center; margin-inline: auto; }
+.mg-globe canvas, .mg-globe img { display: block; width: 100%; height: auto; }
